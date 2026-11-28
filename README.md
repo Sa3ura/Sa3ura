@@ -1,19 +1,12 @@
 <div align="center">
 
-```text
-   _____        ____
-  / ____|      |___ \
- | (___   __ _   __) |_   _ _ __ __ _
-  \___ \ / _` | |__ <| | | | '__/ _` |
-  ____) | (_| | ___) | |_| | | | (_| |
- |_____/ \__,_||____/ \__,_|_|  \__,_|
-```
+<img src="assets/banner.svg" alt="Sa3ura — Full-Stack Developer" width="1200" />
 
-**Full-Stack Developer · Builder of Clean Web Apps & Developer Tools**
-
-构建实用的全栈应用、精致的状态监控主题与效率工具。
+<p><strong>Full-Stack Developer · Builder of Clean Web Apps & Developer Tools</strong></p>
 
 <p>
+  <a href="https://yori.pro"><img alt="Website" src="https://img.shields.io/badge/Website-yori.pro-5EEAD4?style=flat-square&labelColor=0F172A" /></a>
+  <a href="mailto:admin@yori.pro"><img alt="Email" src="https://img.shields.io/badge/Email-admin%40yori.pro-2563eb?style=flat-square&logo=maildotru&logoColor=white" /></a>
   <a href="https://github.com/Sa3ura?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-GitHub-181717?style=flat-square&logo=github" /></a>
   <a href="https://icms.unjust.cn/"><img alt="ICMS Demo" src="https://img.shields.io/badge/Live_Demo-ICMS-42b883?style=flat-square" /></a>
 </p>
@@ -26,7 +19,7 @@
 
 - 💻 **Focus**: Full-stack web engineering, frontend theming & interaction design, edge services, and automation tooling.
 - 🛠️ **Current Stack**: TypeScript · React · Vue 3 · Java (Spring Boot) · Go · Python · Cloudflare Workers
-- 🌱 **Currently Exploring**: Edge-first architectures, clean UI systems, and developer productivity tools.
+- 🌐 **Homepage**: [yori.pro](https://yori.pro) · ✉️ **Email**: [admin@yori.pro](mailto:admin@yori.pro)
 
 ---
 
