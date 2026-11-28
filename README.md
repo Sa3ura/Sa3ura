@@ -52,6 +52,14 @@
 | **[icms](https://github.com/Sa3ura/icms)** | `Vue 3` `Spring Boot 3` `Java 17` | 智慧教室管理系统 — 连接教室预约、课表、设备监控与工单协作（[在线体验](https://icms.unjust.cn/)） |
 | **[cfsm-theme-glyphscape](https://github.com/Sa3ura/cfsm-theme-glyphscape)** | `TypeScript` `React` `Vite` | 「字景 · Glyphscape」状态页主题 — ASCII 锦鲤池塘 / 幽灵鬼域场景、点阵地球仪、三网延迟色块 |
 | **[cfsm-theme-next](https://github.com/Sa3ura/cfsm-theme-next)** | `TypeScript` `React 19` `d3-geo` | 现代风格服务器监控主题 — 交互式全球节点地图、OKLCH 多套配色、双排质量柱与剩余价值计算 |
-| **[workbuddy2api-panel](https://github.com/Sa3ura/workbuddy2api-panel)** | `Go` `Web Panel` | OpenAI 兼容多账号网关与 Web 管理面板（Archived / 仅作归档参考） |
-| **[NLECloud-APP](https://github.com/Sa3ura/NLECloud-APP)** | `Java` | 物联网云平台客户端应用练习项目 |
-| **[XGP_V1](https://github.com/Sa3ura/XGP_V1)** | `Python` | 早期自动化小工具（12★） |
+| **[workbuddy2api-panel](https://github.com/Sa3ura/workbuddy2api-panel)** | `Go` `Web Panel` | OpenAI 兼容多账号网关与 Web 管理面板（已停止维护 / 归档参考） |
+
+---
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sa3ura/Sa3ura/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sa3ura/Sa3ura/output/github-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Sa3ura/Sa3ura/output/github-snake.svg" />
+  </picture>
+</div>
