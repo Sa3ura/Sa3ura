@@ -8,7 +8,7 @@ Full-stack developer — building clean web apps, monitor themes, and developer 
   <samp>
     <a href="https://yori.pro">yori.pro</a> ·
     <a href="mailto:admin@yori.pro">admin@yori.pro</a> ·
-    <a href="https://icms.unjust.cn">icms</a>
+    <a href="https://dews.me/">dews</a>
   </samp>
 </p>
 
